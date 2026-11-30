@@ -1,0 +1,16 @@
+{
+  "models": [
+    { "id": "doubao",     "name": "豆包",       "url": "https://www.doubao.com/chat/",        "color": "#2b6cff" },
+    { "id": "kimi",       "name": "Kimi",       "url": "https://kimi.moonshot.cn/",           "color": "#7c5cff" },
+    { "id": "deepseek",   "name": "DeepSeek",   "url": "https://chat.deepseek.com/",          "color": "#4d6bfe" },
+    { "id": "tongyi",     "name": "通义千问",   "url": "https://tongyi.aliyun.com/qianwen/",  "color": "#ff6a00" },
+    { "id": "chatglm",    "name": "智谱清言",   "url": "https://chatglm.cn/",                 "color": "#16a34a" },
+    { "id": "yuanbao",    "name": "腾讯元宝",   "url": "https://yuanbao.tencent.com/",        "color": "#0ea5e9" },
+    { "id": "xinghuo",    "name": "讯飞星火",   "url": "https://xinghuo.xfyun.cn/",           "color": "#e11d48" },
+    { "id": "yiyan",      "name": "文心一言",   "url": "https://yiyan.baidu.com/",            "color": "#2563eb" },
+    { "id": "hailuo",     "name": "MiniMax",    "url": "https://hailuoai.com/",               "color": "#a855f7" },
+    { "id": "stepfun",    "name": "阶跃星辰",   "url": "https://www.stepfun.com/",            "color": "#059669" },
+    { "id": "baichuan",   "name": "百川",       "url": "https://www.baichuan-ai.com/chat",    "color": "#d97706" },
+    { "id": "lingyi",     "name": "零一万物",   "url": "https://www.01.ai/",                  "color": "#475569" }
+  ]
+}
